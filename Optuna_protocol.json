@@ -1,0 +1,44 @@
+{
+  "outer_folds": 5,
+  "inner_validation_fraction": 0.2,
+  "n_trials_per_fold": 30,
+  "sampler": "TPE (seed = 42 + fold)",
+  "objective": "inner-validation accuracy (maximise)",
+  "early_stopping_patience": 20,
+  "search_space": {
+    "n_d": [
+      8,
+      64
+    ],
+    "n_a": [
+      8,
+      64
+    ],
+    "n_steps": [
+      3,
+      8
+    ],
+    "gamma": [
+      1.0,
+      2.0
+    ],
+    "lambda_sparse": [
+      0.0001,
+      0.01
+    ],
+    "lr": [
+      0.001,
+      0.05
+    ]
+  },
+  "context_network": {
+    "hidden": 64,
+    "alpha": 1.0,
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch": 128,
+    "max_epochs": 100,
+    "patience": 20
+  }
+}
