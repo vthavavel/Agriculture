@@ -55,7 +55,7 @@
       "num_workers": 0,
       "drop_last": false
     },
-    "tabnet_patience": 5,
+    "tabnet_patience": 20,
     "catabnet_patience": 20,
     "context_net": {
       "hidden": 64,
